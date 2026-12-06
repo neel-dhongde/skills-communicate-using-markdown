@@ -1,3 +1,3 @@
-# Daily Learning
+# Daily Learnings
 ## Morning Planning
 ## review
